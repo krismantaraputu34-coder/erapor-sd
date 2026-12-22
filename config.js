@@ -10,5 +10,5 @@
 window.ERAPOR_CONFIG = {
   MODE: 'SUPABASE',
   SUPABASE_URL: 'https://vdkobaicjsvwxlxlnalh.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_4eYHZ2DaZOPRdGUj8ooXTg_T5-Ds5yz'
+  SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZka29iYWljanN2d3hseGxuYWxoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5Mjc5ODMsImV4cCI6MjExMzUwMzk4M30.zn_Tdok2qt7pcX2GQSxrhybTKyfrdsxpayO-ydW18xI'
 };
